@@ -1,0 +1,7 @@
+numpy
+pandas
+scikit-learn==1.9.1
+category_encoders
+xgboost
+statsmodels
+scipy
